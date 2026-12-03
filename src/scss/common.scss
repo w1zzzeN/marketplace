@@ -1,0 +1,59 @@
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #1F2223;  
+    --color: #D9B263;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    font-family: 'OpenSans';
+    background: var(--bg);
+    color: var(--color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+button, input, textarea {
+    background: transparent;
+    color: inherit;
+    font-size: inherit;
+    font-family: inherit;
+    border: none;
+    outline: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+.content {
+    display: flex;
+}
+
+.container {
+    width: 100%;
+    padding: 0 60px;
+    margin: 0 auto;
+}
